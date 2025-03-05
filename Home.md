@@ -1,1 +1,2 @@
-Welcome to the fitnessProject wiki!
+# Welcome to the fitnessProject wiki 😎!
+## Information for developers ‼️
